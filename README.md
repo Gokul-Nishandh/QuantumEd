@@ -1,4 +1,3 @@
-### ✅ `README.md` (Markdown Code)
 
 # QuantumEd - AI-Powered Educational Environment Scanner
 
